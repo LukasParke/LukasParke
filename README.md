@@ -302,6 +302,7 @@ collection coverage is shown on the cards. [View the public stats source](https:
 
 Thanks to the people following along. Here are a few from the community:
 
+- [@lxlynx](https://github.com/lxlynx)
 - [@Modelplane01](https://github.com/Modelplane01)
 - [@Git-FED](https://github.com/Git-FED)
 - [@JONH-droid](https://github.com/JONH-droid)
@@ -321,7 +322,6 @@ Thanks to the people following along. Here are a few from the community:
 - [@Danyseifedine](https://github.com/Danyseifedine)
 - [@HelloEveryboby](https://github.com/HelloEveryboby)
 - [@Anandprafull](https://github.com/Anandprafull)
-- [@turkonthelurk](https://github.com/turkonthelurk)
 
 [Meet everyone →](https://github.com/LukasParke?tab=followers)
 
