@@ -315,13 +315,13 @@ Thanks to the people following along. Here are a few from the community:
 - [@korbirayen](https://github.com/korbirayen)
 - [@Waledsakr](https://github.com/Waledsakr)
 - [@Cornolio6981](https://github.com/Cornolio6981)
-- [@0xhustlerr](https://github.com/0xhustlerr)
 - [@Ari4ka](https://github.com/Ari4ka)
 - [@robbevs84](https://github.com/robbevs84)
 - [@pinchu2414](https://github.com/pinchu2414)
 - [@Danyseifedine](https://github.com/Danyseifedine)
 - [@HelloEveryboby](https://github.com/HelloEveryboby)
 - [@Anandprafull](https://github.com/Anandprafull)
+- [@turkonthelurk](https://github.com/turkonthelurk)
 
 [Meet everyone →](https://github.com/LukasParke?tab=followers)
 
