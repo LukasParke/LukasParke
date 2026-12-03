@@ -302,6 +302,7 @@ collection coverage is shown on the cards. [View the public stats source](https:
 
 Thanks to the people following along. Here are a few from the community:
 
+- [@falconerbolt](https://github.com/falconerbolt)
 - [@lxlynx](https://github.com/lxlynx)
 - [@Modelplane01](https://github.com/Modelplane01)
 - [@JONH-droid](https://github.com/JONH-droid)
@@ -314,7 +315,6 @@ Thanks to the people following along. Here are a few from the community:
 - [@korbirayen](https://github.com/korbirayen)
 - [@Waledsakr](https://github.com/Waledsakr)
 - [@Cornolio6981](https://github.com/Cornolio6981)
-- [@Ari4ka](https://github.com/Ari4ka)
 - [@robbevs84](https://github.com/robbevs84)
 - [@pinchu2414](https://github.com/pinchu2414)
 - [@Danyseifedine](https://github.com/Danyseifedine)
